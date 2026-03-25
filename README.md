@@ -35,6 +35,3 @@ Practice frontend development skills
 
 
 
-tions
-
-Just say the word 👍
